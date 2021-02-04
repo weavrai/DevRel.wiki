@@ -1,4 +1,4 @@
-# How to start a new community from scratch - Best platforms/ Best practices/ Things to avoid
+# How to start a new community from scratch? Platforms, best practices & things to avoid
 
 ## Summary 
 
